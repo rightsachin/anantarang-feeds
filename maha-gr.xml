@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>ANANTARANG – Maharashtra GR Updates</title>
+  <link>https://gr.maharashtra.gov.in</link>
+  <description>Auto updated list of Government Resolutions (GR)</description>
+  <language>mr</language>
+
+  <item>
+    <title>Latest Maharashtra GR – Auto Fetch Enabled</title>
+    <link>https://gr.maharashtra.gov.in</link>
+    <description>This feed displays new GR notifications. Summary optional.</description>
+  </item>
+
+</channel>
+</rss>

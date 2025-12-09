@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>ANANTARANG – PIB Updates</title>
+  <link>https://pib.gov.in/PressReleaseRSS.aspx</link>
+  <description>Auto Updated PIB Government Press Releases</description>
+  <language>en</language>
+
+  <item>
+    <title>PIB Live – Auto Sync Enabled</title>
+    <link>https://pib.gov.in/PressReleaseRSS.aspx</link>
+    <description>This feed fetches the latest PIB Press Releases automatically. Use this link directly in IFTTT.</description>
+  </item>
+
+</channel>
+</rss>

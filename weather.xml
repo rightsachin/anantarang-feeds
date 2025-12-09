@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>ANANTARANG – Weather Alerts</title>
+  <link>https://mausam.imd.gov.in/</link>
+  <description>Automatic Weather Alerts for Maharashtra</description>
+  <language>en</language>
+
+  <item>
+    <title>Weather Alert System Activated</title>
+    <link>https://mausam.imd.gov.in</link>
+    <description>This feed updates weather warnings from IMD & OpenWeather alerts.</description>
+  </item>
+
+</channel>
+</rss>

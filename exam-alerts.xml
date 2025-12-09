@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>ANANTARANG – Exam Alerts</title>
+  <link>https://mpsc.gov.in</link>
+  <description>Govt Exam Alerts – MPSC, SSC, IBPS, Railways</description>
+  <language>en</language>
+
+  <item>
+    <title>Exam Alerts Auto System Active</title>
+    <link>https://mpsc.gov.in</link>
+    <description>This feed auto-updates exam notifications & important notices.</description>
+  </item>
+
+</channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>ANANTARANG – Government Schemes</title>
+  <link>https://www.india.gov.in</link>
+  <description>Auto Updates of Central & State Govt Schemes</description>
+  <language>mr</language>
+
+  <item>
+    <title>Government Schemes Auto Feed Activated</title>
+    <link>https://www.india.gov.in</link>
+    <description>Latest scheme updates will be auto-synced via IFTTT.</description>
+  </item>
+
+</channel>
+</rss>
